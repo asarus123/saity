@@ -1,0 +1,192 @@
+body {
+    font-family: "Tektur", sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #ffbdf4, #faf0e6);
+    color: #7301b1;
+    line-height: 1.6;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.snowflakes {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 200vh;
+    pointer-events: none;
+    z-index: 0;
+}
+
+header {
+    background: linear-gradient(to bottom, #c8a5fd, #f8bbd9);
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100vh;
+    width: 200px;
+    padding: 1rem;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+    transition: width 0.3s;
+}
+
+header.collapsed {
+    width: 0;
+    padding: 0;
+}
+
+header.collapsed nav {
+    display: none;
+}
+
+#toggleMenu {
+    background: linear-gradient(to bottom, #c8a5fd, #f8bbd9);
+    border: groove #ac17fd;
+    color: #333;
+    font-size: 1.5rem;
+    cursor: pointer;
+    position: fixed;
+    left: 10px;
+    top: 10px;
+    z-index: 1001;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #7301b1;
+    margin-bottom: 2rem;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+
+nav li {
+    margin-bottom: 1rem;
+}
+
+nav a {
+    color: #7301b1;
+    text-decoration: none;
+    transition: color 0.3s;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff4e5f;
+}
+
+#hero {
+    padding: 2rem 0;
+    text-align: center;
+    color: #7301b1;
+}
+
+.hero-content h1 {
+    font-size: 5rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-content p {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+#heroBtn {
+    background: linear-gradient(to bottom, #fce4ec, #bb53fb);
+    color: #333;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#heroBtn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 1rem 2rem 4rem 20px;
+    transition: padding-left 0.3s;
+    flex: 1;
+}
+
+header.collapsed+main {
+    padding-left: 70px;
+}
+
+.achievements-panel {
+    background: linear-gradient(to bottom, #fce4ec, #f8bbd9);
+    color: #7301b1;
+    margin-bottom: 2rem;
+    padding: 4rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.achievements-panel h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    color: #7301b1;
+}
+
+.achievements-panel p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+button {
+    background: linear-gradient(45deg, #39309d, #764ba2);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+footer {
+    text-align: center;
+    padding: 0.5rem;
+    background: linear-gradient(to top, #ffbdf4, #faf0e6);
+    color: #333;
+    margin-top: 0;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-120vh);
+    }
+
+    100% {
+        transform: translateY(200vh);
+    }
+}
